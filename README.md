@@ -1,4 +1,4 @@
-# 🚌 Dashboard de Vendas de Passagens
+#  Dashboard de Vendas de Passagens
 
 Este é um **dashboard interativo em Streamlit** conectado ao banco de dados **Neo4j**, que permite explorar:
 - Clusters de clientes
@@ -9,7 +9,7 @@ O objetivo é fornecer uma ferramenta acessível para representantes de vendas e
 
 ---
 
-## 🚀 Como rodar localmente
+## Como rodar localmente
 
 1. Clone este repositório:
    ```bash
